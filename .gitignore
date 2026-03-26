@@ -1,0 +1,9 @@
+# Hibernate config with passwords
+src/main/resources/hibernate.cfg.xml
+
+# IDE specific files
+.settings/
+.classpath
+.project
+bin/
+target/
